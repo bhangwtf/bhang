@@ -244,11 +244,11 @@
     <div class="about-card" style="border-radius:8px;padding:20px;margin:16px 0;font-size:13px;font-family:'JetBrains Mono',monospace;">
       <div class="detail-grid" style="display:grid;grid-template-columns:140px 1fr;gap:8px 16px;">
         <span class="about-dim">Art Host</span>
-        <span class="about-strong"><a href="https://ordinals.com/sat/45017804610" target="_blank" rel="noopener" class="about-link">45,017,804,610</a> · <span class="collection-choice" data-collection-choice><button type="button" class="collection-link" aria-expanded="false" aria-controls="ocm-genesis-links">OCM GENESIS</button> <span id="ocm-genesis-links" class="collection-choice-panel" role="group" aria-label="OCM Genesis marketplaces"><a href="https://ord.net/collection/ocm-genesis" target="_blank" rel="noopener" title="ord.net"><img src="/about/ord-favicon.svg" alt="ord.net" width="16" height="16"></a><a href="https://osura.com/collections/ocm-genesis" target="_blank" rel="noopener" title="Osura"><img src="/about/osura-favicon.png" alt="Osura" width="16" height="16"></a></span></span> #4610 · Block 9 450x</span>
+        <span class="about-strong"><a href="https://ordinals.com/sat/45017804610" target="_blank" rel="noopener" class="about-link">45,017,804,610</a> · <span class="collection-choice" data-collection-choice><button type="button" class="collection-link" aria-expanded="false" aria-controls="ocm-genesis-links">OCM GENESIS</button> <span id="ocm-genesis-links" class="collection-choice-panel" role="group" aria-label="OCM Genesis marketplaces"><a href="https://ord.net/inscription/-248823" target="_blank" rel="noopener" title="ord.net"><img src="/about/ord-favicon.svg" alt="ord.net" width="16" height="16"></a><a href="https://osura.com/collections/ocm-genesis/d9e4305ede48484583e37d4146b0a7d67ac7688a501c98d8c01fdd750f0468cci327" target="_blank" rel="noopener" title="Osura"><img src="/about/osura-favicon.png" alt="Osura" width="16" height="16"></a></span></span> #4610 · Block 9 450x</span>
         <span class="about-dim">Engine Sat</span>
-        <span class="about-strong"><a href="https://ordinals.com/sat/394947745886" target="_blank" rel="noopener" class="about-link">394,947,745,886</a> · <a href="https://ord.net/collection/wizards" target="_blank" rel="noopener" class="collection-link">THE WIZARDS OF ORD</a> #2242 · Block 78</span>
+        <span class="about-strong"><a href="https://ordinals.com/sat/394947745886" target="_blank" rel="noopener" class="about-link">394,947,745,886</a> · <a href="https://ord.net/inscription/11339089" target="_blank" rel="noopener" class="collection-link">THE WIZARDS OF ORD</a> #2242 · Block 78</span>
         <span class="about-dim">Coin Sat</span>
-        <span class="about-strong">Not listed here · Block 9 450x <span class="about-dim" style="font-weight:400;">(hardcoded in the cube; omitted from this page only)</span></span>
+        <span class="about-strong"><a href="https://ordinals.com/sat/45072904146" target="_blank" rel="noopener" class="about-link">45,072,904,146</a> · <span class="about-dim" style="font-weight:400;">(inscription yet to come)</span> · Block 9 450x</span>
       </div>
     </div>
     <p>Engine tips export <code class="about-strong">BHANG_ENGINE.mount</code>. Coin tips export <code class="about-strong">BHANG_COIN.start</code>.</p>
@@ -353,7 +353,22 @@
         </div>
       </div>
     </div>
-    <p>Latest tip on this sat can update cube faces and surround. Today the tip is <a href="https://ord.net/collection/wizards" target="_blank" rel="noopener" class="collection-link">THE WIZARDS OF ORD</a> #2242. Future tips can carry a dual payload: standalone art plus an engine hop the host reads.</p>
+    <p>Latest tip on this sat can update cube faces and surround. Today the tip is <a href="https://ord.net/inscription/11339089" target="_blank" rel="noopener" class="collection-link">THE WIZARDS OF ORD</a> #2242. Future tips can carry a dual payload: standalone art plus an engine hop the host reads.</p>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:40px;">The Coin Sat</h2>
+    <div class="about-card" style="border-radius:8px;padding:20px;margin:16px 0;font-size:13px;font-family:'JetBrains Mono',monospace;">
+      <div class="detail-grid" style="display:grid;grid-template-columns:140px 1fr;gap:8px 16px;">
+        <span class="about-dim">Number</span>
+        <span class="about-strong"><a href="https://ordinals.com/sat/45072904146" target="_blank" rel="noopener" class="about-link">45,072,904,146</a> <span class="about-dim">(Block 9 450x)</span></span>
+        <span class="about-dim">Name</span>
+        <span class="about-strong">nvsxsmfxltf</span>
+        <span class="about-dim">Role</span>
+        <span class="about-strong">Coin tip (center blit)</span>
+        <span class="about-dim">Status</span>
+        <span class="about-dim">Inscription yet to come — center stays empty until a valid <code class="about-strong">BHANG_COIN</code> tip lands here.</span>
+      </div>
+    </div>
+    <p>Latest tip on this sat paints the open center from an offscreen blit each frame. Reinscribe here to change the coin without reminting the host.</p>
 
     <h2 class="about-title" style="font-size:18px;margin-top:40px;">How It's Built</h2>
     <p>Built with the open <a href="https://github.com/metagood/OCM-Dimensions" target="_blank" rel="noopener" class="about-link">OCM Dimensions</a> toolchain on the Three.js library path: compress to a gzip <code class="about-strong">td=</code> shell, then inscribe. Only the render code goes on chain.</p>
