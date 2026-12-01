@@ -1,20 +1,20 @@
 {
-  "exported_at": "2026-12-01T10:36:49.327Z",
-  "snapshot_block_height": 978316,
+  "exported_at": "2026-12-01T14:37:22.995Z",
+  "snapshot_block_height": 978340,
   "conservation": {
     "target": 308915776,
-    "live_sats": 308915520,
-    "queued_sats": 256,
+    "live_sats": 308915776,
+    "queued_sats": 0,
     "accounted": 308915776,
     "gap": 0,
     "duplicate": 0
   },
   "trace": {
-    "status": "tracing",
-    "last_run": "2026-12-01 10:36:02",
-    "total_utxos_found": 1982,
+    "status": "complete",
+    "last_run": "2026-12-01 14:36:22",
+    "total_utxos_found": 1989,
     "fee_sats_retraced": "0",
-    "queue_size": 1
+    "queue_size": 0
   },
   "series": [
     {
@@ -27,9 +27,9 @@
       "estimated_year": "2019",
       "mined": 1,
       "stats": {
-        "utxo_count": 858,
-        "wallet_count": 673,
-        "total_sats": 308915520,
+        "utxo_count": 859,
+        "wallet_count": 674,
+        "total_sats": 308915776,
         "inscribed_count": 0
       },
       "utxos": [
@@ -284,14 +284,14 @@
           "first_seen": "2026-05-11 08:35:22"
         },
         {
-          "outpoint": "04f6d7e4befaba63c0687e63e17f5b6b3462547eafdb363eeb779034d29302a9:2",
+          "outpoint": "10c2d4f2ff65f351839e59e57702daa4bab03d8cee86c130f17964d1ad318f3c:2",
           "address": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
           "sat_range_start": "1773906037756796",
           "sat_range_end": "1773906039836347",
           "sat_count": 2079552,
-          "input_offset": "1912641617338",
-          "last_moved": "2026-12-01 08:36:00",
-          "first_seen": "2026-12-01 10:35:25"
+          "input_offset": "1882641602560",
+          "last_moved": "2026-12-01 11:07:01",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "b3fe28f51852dcfffb61b00e634cb6bac1011d9477c601f1b32b2a8e907d8b05:0",
@@ -578,14 +578,14 @@
           "first_seen": "2026-05-11 01:32:08"
         },
         {
-          "outpoint": "04f6d7e4befaba63c0687e63e17f5b6b3462547eafdb363eeb779034d29302a9:2",
+          "outpoint": "10c2d4f2ff65f351839e59e57702daa4bab03d8cee86c130f17964d1ad318f3c:2",
           "address": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
           "sat_range_start": "1773906022402751",
           "sat_range_end": "1773906023663875",
           "sat_count": 1261125,
-          "input_offset": "2197092974682",
-          "last_moved": "2026-12-01 08:36:00",
-          "first_seen": "2026-12-01 10:35:25"
+          "input_offset": "2167092959904",
+          "last_moved": "2026-12-01 11:07:01",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "f6e956d8d239fafec445397ea1896b667d7f84d3299b21694b982b7e81f990ae:23",
@@ -1868,14 +1868,14 @@
           "first_seen": "2026-05-16 01:16:27"
         },
         {
-          "outpoint": "04f6d7e4befaba63c0687e63e17f5b6b3462547eafdb363eeb779034d29302a9:2",
+          "outpoint": "10c2d4f2ff65f351839e59e57702daa4bab03d8cee86c130f17964d1ad318f3c:2",
           "address": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
           "sat_range_start": "1773906129536828",
           "sat_range_end": "1773906129818103",
           "sat_count": 281276,
-          "input_offset": "3640973286425",
-          "last_moved": "2026-12-01 08:36:00",
-          "first_seen": "2026-12-01 10:35:25"
+          "input_offset": "3610973271647",
+          "last_moved": "2026-12-01 11:07:01",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "7c0e3d449f70c9060dd6ff02e553c8be5b6560888f22282d419c9291600a50ec:0",
@@ -4690,14 +4690,14 @@
           "first_seen": "2026-07-07 02:59:26"
         },
         {
-          "outpoint": "5d53bec48e1644f6b89ae769d53c39bba48cbbb9a4c5dbfe7c05154c6e3c605c:7",
+          "outpoint": "637fc0c2d747f6db12f737c88843aa8737d3c5f37cb005a718343852f0a9a949:3",
           "address": "bc1q4vxcxw7mpg9dcryqu0kav8awrn7qk5e6wgs3hg",
           "sat_range_start": "1773906056187369",
           "sat_range_end": "1773906056224463",
           "sat_count": 37095,
-          "input_offset": "1006952905",
-          "last_moved": "2026-12-01 06:22:56",
-          "first_seen": "2026-12-01 06:35:29"
+          "input_offset": "924828120",
+          "last_moved": "2026-12-01 10:50:20",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "a7127123228e7745bddbc1af5897995b431bbeec0d5c959a390ef97a6d16c1b7:0",
@@ -4784,18 +4784,14 @@
           "first_seen": "2026-05-13 20:47:13"
         },
         {
-          "outpoint": "00dfb754fd78772c79608e68efc7b2281e05e5266c1a1a0566ddb1a66583f655:24",
-          "address": "bc1qx9n80t5q7tfmutzaj0ramzzzsvtveara68zntc",
+          "outpoint": "2dc35f9749556b094203b9a382511c6f3104af827db54c0e00aa76bc386e36ed:0",
+          "address": "bc1qvzgrkefd8v536de2vqhx4d25e5rly7lgk3p2vp",
           "sat_range_start": "1773906051160787",
           "sat_range_end": "1773906051197145",
           "sat_count": 36359,
-          "input_offset": "832609123",
-          "last_moved": "2026-11-30 00:32:52",
-          "first_seen": "2026-11-30 02:36:50",
-          "wallet_label": {
-            "label": "Kraken",
-            "kind": "exchange"
-          }
+          "input_offset": "361063628754",
+          "last_moved": "2026-12-01 13:20:13",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "aec1d4a09a3465d9d72fffd3c37b7cbfa4d57aa9292b4b87b9de556963a7324b:1",
@@ -4982,14 +4978,14 @@
           "first_seen": "2026-05-09 16:27:48"
         },
         {
-          "outpoint": "5eeefa713b449e211c8da13e9bfd11ee73134bbe29f8c97cd0961aefd9c8ccdd:1",
-          "address": "bc1q098uhd2rl7wgl2kfmpute9stmqvw6lczqt83uz9ewuv785mktr0qwfyazs",
+          "outpoint": "5b770d79be563b49a87bacf313e0e8862ba8c18f934d39e6f862cb688d61c735:1",
+          "address": "bc1qp26ta7pt0u9c8wqpxl0xxhfd4rup38v5ep9v3tsr8e8vmasmxghq4r5uvp",
           "sat_range_start": "1773906144169107",
           "sat_range_end": "1773906144200119",
           "sat_count": 31013,
-          "input_offset": "51189228005",
-          "last_moved": "2026-11-23 17:23:08",
-          "first_seen": "2026-11-23 18:34:59"
+          "input_offset": "49169228005",
+          "last_moved": "2026-12-01 10:50:20",
+          "first_seen": "2026-12-01 14:36:03"
         },
         {
           "outpoint": "bd7eb16292cbaae954a1cfc5b2f90e7a95d226ce23558c25db226ceb4eeae80c:0",
@@ -8788,6 +8784,16 @@
           "first_seen": "2026-05-12 08:59:15"
         },
         {
+          "outpoint": "22b90934a8a7609dfed2f42e83ae9a3f3ad37b509b473f92cd35889fecde03b9:20",
+          "address": "bc1p2gfxwrwqmmezpr5fq4lx9ne7lhrwhtt2g0cmq6cfysqs4tuzh3sqwr6erh",
+          "sat_range_start": "1773906055179213",
+          "sat_range_end": "1773906055179468",
+          "sat_count": 256,
+          "input_offset": "8493823",
+          "last_moved": "2026-12-01 13:20:13",
+          "first_seen": "2026-12-01 14:36:22"
+        },
+        {
           "outpoint": "6d743bd88523c306ea4a148929dafd3951240294d4a313c87b079d29ee3ec837:2",
           "address": "bc1q5v24n0zxpqdw89j2ld7zaxz03j28hekt2lkfjm",
           "sat_range_start": "1773906144564613",
@@ -8869,7 +8875,7 @@
           "range_count": 3,
           "outpoint_count": 1,
           "bhang_sats": 3621953,
-          "btc_balance_sats": 3917700018642
+          "btc_balance_sats": 3887700018642
         },
         {
           "address": "bc1q5fgcclcp90rqyxq9587kpn0s7kvsftk5ufjme7",
@@ -8982,7 +8988,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 889832,
-          "btc_balance_sats": 4479790831980
+          "btc_balance_sats": 4491847898305
         },
         {
           "address": "bc1qj589mwxxqppxr73q4ueyzx8pdnc3fc2fk25xzangp3ku3pt68mls78rc0m",
@@ -9013,17 +9019,6 @@
           "btc_balance_sats": 474261302843
         },
         {
-          "address": "bc1qx9n80t5q7tfmutzaj0ramzzzsvtveara68zntc",
-          "range_count": 2,
-          "outpoint_count": 2,
-          "bhang_sats": 491359,
-          "btc_balance_sats": 2248787939856,
-          "wallet_label": {
-            "label": "Kraken",
-            "kind": "exchange"
-          }
-        },
-        {
           "address": "1DnhBCSAGMzSLEDfExBpoN64C3MVH4uYtc",
           "range_count": 3,
           "outpoint_count": 1,
@@ -9042,7 +9037,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 371736,
-          "btc_balance_sats": 1306643401324
+          "btc_balance_sats": 1306697223681
         },
         {
           "address": "bc1q0ymzksy046tv4z88ts5nmu7s574umnwmdev3rt",
@@ -9056,7 +9051,7 @@
           "range_count": 2,
           "outpoint_count": 2,
           "bhang_sats": 360405,
-          "btc_balance_sats": 571970301249
+          "btc_balance_sats": 576370301249
         },
         {
           "address": "3FsDiWdG76meMpdCLbVV4dUXhrFyaLrtxL",
@@ -9240,6 +9235,13 @@
           "outpoint_count": 1,
           "bhang_sats": 89211,
           "btc_balance_sats": 42542898642
+        },
+        {
+          "address": "bc1qvzgrkefd8v536de2vqhx4d25e5rly7lgk3p2vp",
+          "range_count": 2,
+          "outpoint_count": 2,
+          "bhang_sats": 78089,
+          "btc_balance_sats": 1425693061201
         },
         {
           "address": "bc1q8taf2eca7pn9wu4czt8fgftqm288xtfxdyt33syzxuexxty733xsszghzk",
