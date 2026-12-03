@@ -1,20 +1,20 @@
 {
-  "exported_at": "2026-12-03T14:36:27.439Z",
-  "snapshot_block_height": 978628,
+  "exported_at": "2026-12-03T18:37:19.115Z",
+  "snapshot_block_height": 978656,
   "conservation": {
     "target": 308915776,
-    "live_sats": 308738194,
-    "queued_sats": 177582,
+    "live_sats": 308839099,
+    "queued_sats": 76677,
     "accounted": 308915776,
     "gap": 0,
     "duplicate": 0
   },
   "trace": {
     "status": "tracing",
-    "last_run": "2026-12-03 14:35:42",
-    "total_utxos_found": 2032,
+    "last_run": "2026-12-03 18:36:03",
+    "total_utxos_found": 2042,
     "fee_sats_retraced": "0",
-    "queue_size": 3
+    "queue_size": 1
   },
   "series": [
     {
@@ -27,9 +27,9 @@
       "estimated_year": "2019",
       "mined": 1,
       "stats": {
-        "utxo_count": 856,
-        "wallet_count": 669,
-        "total_sats": 308738194,
+        "utxo_count": 858,
+        "wallet_count": 671,
+        "total_sats": 308839099,
         "inscribed_count": 0
       },
       "utxos": [
@@ -2658,24 +2658,24 @@
           "first_seen": "2026-11-25 22:35:08"
         },
         {
-          "outpoint": "1db854a6a3070ff0e04781fee6785d7021fd6110ad81eb4f6868eaff69e20bf4:1",
-          "address": "bc1qw60fgley3fn9zz436j6j3ks2l9vlmzufq2fh4xhkem5qn49f63sqyj8eer",
+          "outpoint": "b1e1235499b0265d47016f259c6931f940114d0f6141e63b6793415a96e42080:1",
+          "address": "bc1qrwtxqwdxfwalefc990e2a9dlyft44ptyn2a8fjjf3r2g2fxadewq5a5gmp",
           "sat_range_start": "1773906313583200",
           "sat_range_end": "1773906313731064",
           "sat_count": 147865,
-          "input_offset": "85391527434",
-          "last_moved": "2026-12-02 16:30:18",
-          "first_seen": "2026-12-02 18:36:28"
+          "input_offset": "75391527434",
+          "last_moved": "2026-12-03 15:23:39",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
-          "outpoint": "7ede9950a9a6edf3a8d4931057811f73812ddde36cf5353fbdf887998f02bfb9:0",
+          "outpoint": "c65968ddaa30a497a1e027453f91a18276397b1195651951f9d6916308af09bc:0",
           "address": "bc1qeh5e4ndkrs9sxw8wed2yce69tkrg7t003rz4vk5jhkaf6knkem4q944qvt",
           "sat_range_start": "1773906201320615",
           "sat_range_end": "1773906201466004",
           "sat_count": 145390,
           "input_offset": "71023723738",
-          "last_moved": "2026-08-01 22:48:35",
-          "first_seen": "2026-08-02 02:05:09"
+          "last_moved": "2026-12-03 15:52:26",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
           "outpoint": "9765b24ebe2be06514d1786ce92a516b5eb1e9ab98e49ba2040fdfafb80d9e1f:2",
@@ -3952,6 +3952,16 @@
           "first_seen": "2026-09-06 15:51:14"
         },
         {
+          "outpoint": "32d687a9916c18eb68ef2597fb043ffa047a3f900c3f7107d4f9f540ae485bf4:0",
+          "address": "bc1qfmkugrdaegulkmpe9huzmcyavdk06qg4vvf5ra",
+          "sat_range_start": "1773906084069554",
+          "sat_range_end": "1773906084133363",
+          "sat_count": 63810,
+          "input_offset": "836711",
+          "last_moved": "2026-12-03 14:48:51",
+          "first_seen": "2026-12-03 18:35:52"
+        },
+        {
           "outpoint": "984f9ddaf7b7592fed0ef5da272c301350d0bdb57805de32f4b2023598a4ec15:0",
           "address": "bc1q9wc39tmjp4sv7lmrrfsmvdg37wgv9pdd2m47xw8k7evr0nvv9qdsqfjc7x",
           "sat_range_start": "1773906308147272",
@@ -4556,14 +4566,14 @@
           "first_seen": "2026-05-12 20:07:38"
         },
         {
-          "outpoint": "e7f533516ad5a9c9f444944c05ca0c20e6657c5e8dab34abf687b4c402312d83:2",
+          "outpoint": "29d9b7468a1c19f4a2336c1cd133aaab6466d4d493f71e0161665d4b82e6eb27:2",
           "address": "bc1qatjx2qc8vxz39m0qdz303z8et2pgmc74xz8km3",
           "sat_range_start": "1773906176990206",
           "sat_range_end": "1773906177030514",
           "sat_count": 40309,
-          "input_offset": "340528655536",
-          "last_moved": "2026-12-02 17:48:45",
-          "first_seen": "2026-12-02 18:36:28"
+          "input_offset": "338714638292",
+          "last_moved": "2026-12-03 17:15:26",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
           "outpoint": "ce20f87ab2933ec78123e1cebccf29aec0accdedef4335ddd9cd7495dcede3ef:7",
@@ -4668,6 +4678,16 @@
           "input_offset": "12589065105",
           "last_moved": "2026-07-06 09:27:29",
           "first_seen": "2026-07-07 02:59:26"
+        },
+        {
+          "outpoint": "9a40dee67bdf1e46eca7397e0b453c784ee24af04130f0afbccd5a404377093e:10",
+          "address": "bc1q4vxcxw7mpg9dcryqu0kav8awrn7qk5e6wgs3hg",
+          "sat_range_start": "1773906056187369",
+          "sat_range_end": "1773906056224463",
+          "sat_count": 37095,
+          "input_offset": "566388515",
+          "last_moved": "2026-12-03 18:12:14",
+          "first_seen": "2026-12-03 18:35:56"
         },
         {
           "outpoint": "a7127123228e7745bddbc1af5897995b431bbeec0d5c959a390ef97a6d16c1b7:0",
@@ -4968,14 +4988,14 @@
           "first_seen": "2026-11-25 22:35:11"
         },
         {
-          "outpoint": "483459010e63f63ebe39cb39578eb3066a8566b9aa1edf6350d6f84c5d9ac550:0",
-          "address": "3AAqiJfQUiiqPVDcZFa2mgiv597NFvcPU3",
+          "outpoint": "6a7c9d53a6c21714716ca190c5552be2f30669e58e00f42dbd806ba024d15a7b:1",
+          "address": "bc1qfwh5drujyrl7mlgywqfpfla7hftx4032uffu7l",
           "sat_range_start": "1773906020934838",
           "sat_range_end": "1773906020965541",
           "sat_count": 30704,
-          "input_offset": "1621624544",
-          "last_moved": "2022-11-08 13:13:08",
-          "first_seen": "2026-05-14 15:41:24"
+          "input_offset": "1621624814",
+          "last_moved": "2026-12-03 17:54:36",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
           "outpoint": "ddf6f948ca086191ecd389ad8ee4cc1451e27a86a9f0e25ee5647a01842cbeac:0",
@@ -6770,14 +6790,14 @@
           "first_seen": "2026-05-12 01:06:51"
         },
         {
-          "outpoint": "9a6797d3521839175c3bbf33e1b0a1572e568fdadce1a20b94ef3362855b4f40:0",
-          "address": "bc1q88h09suph3ft7sheaqv3tjsrsv0csrrnm6xr63tks8hnef9rv9fsjfyh2t",
+          "outpoint": "9f43bb854b8c8a377dc7272b1de556a64b8f7185792086a805787fc16b5af146:1",
+          "address": "bc1qcsgwrcsjc9jn8xa7p26pmdmlsvfhaf8mlrd0aj77vwcpuvn7ysqqpmc9lp",
           "sat_range_start": "1773906159234402",
           "sat_range_end": "1773906159238695",
           "sat_count": 4294,
-          "input_offset": "21781544820",
-          "last_moved": "2025-09-17 19:11:02",
-          "first_seen": "2026-05-12 13:58:06"
+          "input_offset": "21781529820",
+          "last_moved": "2026-12-03 16:28:14",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
           "outpoint": "092b9f3c5888af240701459e45a91529cb84d05343ff2fd8cb25b95930ba039f:1",
@@ -7034,14 +7054,14 @@
           "first_seen": "2026-05-10 13:06:41"
         },
         {
-          "outpoint": "98eb39ffe14f0577a6c08003755c17292740797e6f57a45792a82dc5dca6b00b:2",
+          "outpoint": "2357a0c2fea40136882ca8a2f603241e5348eee34844a95e21752a49b949d813:2",
           "address": "bc1qat0dv53223m68kv0xc39u86ugtlpzchhl8s5y9",
           "sat_range_start": "1773906326432487",
           "sat_range_end": "1773906326435945",
           "sat_count": 3459,
-          "input_offset": "42299658892",
-          "last_moved": "2026-06-25 14:42:20",
-          "first_seen": "2026-06-25 14:36:07"
+          "input_offset": "32299641648",
+          "last_moved": "2026-12-03 18:28:10",
+          "first_seen": "2026-12-03 18:35:48"
         },
         {
           "outpoint": "9d37e56a8a489e38c8aa49ca5e6cfa1fcbb65f47a045aacaa3d11bc8a59d5722:2",
@@ -7826,14 +7846,14 @@
           "first_seen": "2026-05-12 01:15:09"
         },
         {
-          "outpoint": "16c051f459e72547c728abdfb63f64364a9b4c24ed068d23ecc87135e413dc8e:2",
-          "address": "bc1qtm40mwm7fg67lrk8j6x34nnyvwqapemr502ney23e8m55qm9nujsnggpf9",
+          "outpoint": "7f42879b150cb3d72f6d1266f065386a9d79c428ce557eaf2b95ca3cc21b4a08:2",
+          "address": "bc1q5k8dcm4yt37l525nkk2s92p2zvgxfwujvmnenj9utstuj3v9c9pqk8ld6k",
           "sat_range_start": "1773906296706327",
           "sat_range_end": "1773906296707451",
           "sat_count": 1125,
-          "input_offset": "10660939069",
-          "last_moved": "2026-10-14 20:52:33",
-          "first_seen": "2026-10-14 22:35:48"
+          "input_offset": "20660939069",
+          "last_moved": "2026-12-03 17:32:51",
+          "first_seen": "2026-12-03 18:35:49"
         },
         {
           "outpoint": "d0991bc4a944d8a545783e6b255132951880403650f2d0526359ecc3585c0ccf:0",
@@ -7846,14 +7866,14 @@
           "first_seen": "2026-08-03 10:35:44"
         },
         {
-          "outpoint": "16c051f459e72547c728abdfb63f64364a9b4c24ed068d23ecc87135e413dc8e:2",
-          "address": "bc1qtm40mwm7fg67lrk8j6x34nnyvwqapemr502ney23e8m55qm9nujsnggpf9",
+          "outpoint": "7f42879b150cb3d72f6d1266f065386a9d79c428ce557eaf2b95ca3cc21b4a08:2",
+          "address": "bc1q5k8dcm4yt37l525nkk2s92p2zvgxfwujvmnenj9utstuj3v9c9pqk8ld6k",
           "sat_range_start": "1773906296705242",
           "sat_range_end": "1773906296706326",
           "sat_count": 1085,
-          "input_offset": "10660940194",
-          "last_moved": "2026-10-14 20:52:33",
-          "first_seen": "2026-10-14 22:35:48"
+          "input_offset": "20660940194",
+          "last_moved": "2026-12-03 17:32:51",
+          "first_seen": "2026-12-03 18:35:49"
         },
         {
           "outpoint": "869309c183490d99fc440a1f40aa51f3f8a2482dc280ac2816d35a4a0ef0948d:0",
@@ -8870,7 +8890,7 @@
           "range_count": 10,
           "outpoint_count": 6,
           "bhang_sats": 2381606,
-          "btc_balance_sats": 15936450744777,
+          "btc_balance_sats": 16536251244777,
           "wallet_label": {
             "label": "Binance Cold Wallet",
             "kind": "exchange"
@@ -8976,7 +8996,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 889832,
-          "btc_balance_sats": 4643210428096
+          "btc_balance_sats": 4874348986974
         },
         {
           "address": "bc1qj589mwxxqppxr73q4ueyzx8pdnc3fc2fk25xzangp3ku3pt68mls78rc0m",
@@ -8997,7 +9017,7 @@
           "range_count": 4,
           "outpoint_count": 2,
           "bhang_sats": 554309,
-          "btc_balance_sats": 4259859522138
+          "btc_balance_sats": 4262125966001
         },
         {
           "address": "3MnJVJkfU28gVjLWayMErmGjWQVfH5h8rC",
@@ -9025,7 +9045,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 371736,
-          "btc_balance_sats": 1304583739756
+          "btc_balance_sats": 1304933641438
         },
         {
           "address": "bc1q0ymzksy046tv4z88ts5nmu7s574umnwmdev3rt",
@@ -9067,7 +9087,7 @@
           "range_count": 6,
           "outpoint_count": 5,
           "bhang_sats": 281810,
-          "btc_balance_sats": 8178087306507
+          "btc_balance_sats": 8207401933270
         },
         {
           "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
@@ -9081,7 +9101,7 @@
           "range_count": 5,
           "outpoint_count": 4,
           "bhang_sats": 276120,
-          "btc_balance_sats": 4055430955227
+          "btc_balance_sats": 4065495741606
         },
         {
           "address": "bc1q0u35spz0y30hnyg676zjcg5v4g6xs65lpcu9af",
@@ -9123,7 +9143,7 @@
           "range_count": 3,
           "outpoint_count": 3,
           "bhang_sats": 201090,
-          "btc_balance_sats": 3293162009204
+          "btc_balance_sats": 3233162002128
         },
         {
           "address": "3Kx4doXvL4UhDrKJqn8FoS5wVU3VeS9ebM",
@@ -9389,11 +9409,11 @@
           "btc_balance_sats": 203083930613
         },
         {
-          "address": "bc1qtm40mwm7fg67lrk8j6x34nnyvwqapemr502ney23e8m55qm9nujsnggpf9",
+          "address": "bc1q5k8dcm4yt37l525nkk2s92p2zvgxfwujvmnenj9utstuj3v9c9pqk8ld6k",
           "range_count": 2,
           "outpoint_count": 1,
           "bhang_sats": 2210,
-          "btc_balance_sats": 25000000000
+          "btc_balance_sats": 45000000000
         },
         {
           "address": "34pVmupJpoFmML5L97iQqRQ8aBBgrPfY9Y",
