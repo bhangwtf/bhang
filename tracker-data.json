@@ -1,20 +1,20 @@
 {
-  "exported_at": "2026-12-05T06:37:58.624Z",
-  "snapshot_block_height": 978842,
+  "exported_at": "2026-12-05T10:40:00.665Z",
+  "snapshot_block_height": 978869,
   "conservation": {
     "target": 308915776,
-    "live_sats": 308915776,
-    "queued_sats": 0,
+    "live_sats": 308915230,
+    "queued_sats": 546,
     "accounted": 308915776,
     "gap": 0,
     "duplicate": 0
   },
   "trace": {
-    "status": "complete",
-    "last_run": "2026-12-05 06:35:04",
-    "total_utxos_found": 2117,
+    "status": "tracing",
+    "last_run": "2026-12-05 10:36:33",
+    "total_utxos_found": 2118,
     "fee_sats_retraced": "0",
-    "queue_size": 0
+    "queue_size": 1
   },
   "series": [
     {
@@ -27,9 +27,9 @@
       "estimated_year": "2019",
       "mined": 1,
       "stats": {
-        "utxo_count": 859,
-        "wallet_count": 670,
-        "total_sats": 308915776,
+        "utxo_count": 858,
+        "wallet_count": 669,
+        "total_sats": 308915230,
         "inscribed_count": 0
       },
       "utxos": [
@@ -4526,14 +4526,14 @@
           "first_seen": "2026-05-13 04:51:32"
         },
         {
-          "outpoint": "c3beb5617c3cbee37a0d24dd08c799eb005846ed66a8b8b341ca845d50e3e150:0",
+          "outpoint": "2f665c00cfa98685a449e57fe9926296aebd77fd3b206a1b229ae4868b583f19:1",
           "address": "bc1qx2x5cqhymfcnjtg902ky6u5t5htmt7fvqztdsm028hkrvxcl4t2sjtpd9l",
           "sat_range_start": "1773906129910404",
           "sat_range_end": "1773906129951971",
           "sat_count": 41568,
-          "input_offset": "1032122851948",
-          "last_moved": "2026-12-04 08:56:52",
-          "first_seen": "2026-12-04 10:35:04",
+          "input_offset": "1039908851393",
+          "last_moved": "2026-12-05 08:13:41",
+          "first_seen": "2026-12-05 10:36:31",
           "wallet_label": {
             "label": "Coinbase",
             "kind": "exchange"
@@ -8602,16 +8602,6 @@
           "first_seen": "2026-05-11 12:55:50"
         },
         {
-          "outpoint": "6ec997c465c5db9212738c3d7b44875619dfbb791df8d6c3d17485fa71daaf4b:0",
-          "address": "bc1pmxxspmyy7yfgdzw393j9wvkcxxddmnx3tng0cxjdmfts04k7eclsxa4x35",
-          "sat_range_start": "1773906299999999",
-          "sat_range_end": "1773906300000544",
-          "sat_count": 546,
-          "input_offset": "9396231480",
-          "last_moved": "2026-09-23 08:54:36",
-          "first_seen": "2026-09-23 14:35:43"
-        },
-        {
           "outpoint": "1a92ae1d115d0f3fa0381f8ef7052fa0782fa98a1f7482ed0ef5f2f52d727d4b:0",
           "address": "bc1q2rq5vgs6869sz523r9r3wqyct49569ww7hx9cw",
           "sat_range_start": "1773906314114553",
@@ -8897,7 +8887,7 @@
           "range_count": 12,
           "outpoint_count": 8,
           "bhang_sats": 3257884,
-          "btc_balance_sats": 18844819744777,
+          "btc_balance_sats": 19133296444777,
           "wallet_label": {
             "label": "Binance Cold Wallet",
             "kind": "exchange"
@@ -9056,7 +9046,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 371736,
-          "btc_balance_sats": 1325798326422
+          "btc_balance_sats": 1325889676232
         },
         {
           "address": "bc1q0ymzksy046tv4z88ts5nmu7s574umnwmdev3rt",
@@ -9091,7 +9081,7 @@
           "range_count": 2,
           "outpoint_count": 2,
           "bhang_sats": 294164,
-          "btc_balance_sats": 426656978041
+          "btc_balance_sats": 436076510101
         },
         {
           "address": "1NhJGUJu8rrTwPS4vopsdTqqcK4nAwdLwJ",
@@ -9105,7 +9095,7 @@
           "range_count": 6,
           "outpoint_count": 5,
           "bhang_sats": 281810,
-          "btc_balance_sats": 8578338627505
+          "btc_balance_sats": 8595923748775
         },
         {
           "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
@@ -9119,7 +9109,7 @@
           "range_count": 5,
           "outpoint_count": 4,
           "bhang_sats": 276120,
-          "btc_balance_sats": 4115874478037
+          "btc_balance_sats": 4119172697822
         },
         {
           "address": "bc1q0u35spz0y30hnyg676zjcg5v4g6xs65lpcu9af",
