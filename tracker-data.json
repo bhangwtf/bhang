@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-06T02:35:33.651Z",
-  "snapshot_block_height": 978955,
+  "exported_at": "2026-12-06T06:38:20.133Z",
+  "snapshot_block_height": 978980,
   "conservation": {
     "target": 308915776,
     "live_sats": 308915776,
@@ -11,7 +11,7 @@
   },
   "trace": {
     "status": "complete",
-    "last_run": "2026-12-06 02:34:52",
+    "last_run": "2026-12-06 06:35:13",
     "total_utxos_found": 2144,
     "fee_sats_retraced": "0",
     "queue_size": 0
@@ -9056,7 +9056,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 371736,
-          "btc_balance_sats": 1326695672176
+          "btc_balance_sats": 1326769911306
         },
         {
           "address": "bc1q0ymzksy046tv4z88ts5nmu7s574umnwmdev3rt",
@@ -9105,7 +9105,7 @@
           "range_count": 6,
           "outpoint_count": 5,
           "bhang_sats": 281810,
-          "btc_balance_sats": 8669515797181
+          "btc_balance_sats": 8681132741822
         },
         {
           "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
@@ -9305,7 +9305,7 @@
           "range_count": 2,
           "outpoint_count": 2,
           "bhang_sats": 39130,
-          "btc_balance_sats": 1134648681006
+          "btc_balance_sats": 1148469549478
         },
         {
           "address": "bc1q03t3r45faxf5kcqz6dscy6c832w2xlr3vp2tqt",
@@ -9424,7 +9424,7 @@
           "range_count": 2,
           "outpoint_count": 1,
           "bhang_sats": 2210,
-          "btc_balance_sats": 2463760530994
+          "btc_balance_sats": 2453291645284
         },
         {
           "address": "34pVmupJpoFmML5L97iQqRQ8aBBgrPfY9Y",
