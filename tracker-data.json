@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-06T10:35:33.971Z",
-  "snapshot_block_height": 978998,
+  "exported_at": "2026-12-06T14:36:50.526Z",
+  "snapshot_block_height": 979023,
   "conservation": {
     "target": 308915776,
     "live_sats": 308915776,
@@ -11,8 +11,8 @@
   },
   "trace": {
     "status": "complete",
-    "last_run": "2026-12-06 10:34:52",
-    "total_utxos_found": 2144,
+    "last_run": "2026-12-06 14:35:02",
+    "total_utxos_found": 2163,
     "fee_sats_retraced": "0",
     "queue_size": 0
   },
@@ -28,7 +28,7 @@
       "mined": 1,
       "stats": {
         "utxo_count": 859,
-        "wallet_count": 672,
+        "wallet_count": 676,
         "total_sats": 308915776,
         "inscribed_count": 0
       },
@@ -1020,14 +1020,14 @@
           "first_seen": "2026-05-10 12:09:09"
         },
         {
-          "outpoint": "dc7fc3208c682dcab4720b5054d95f774a9342f928991fdd85efaf7f74886908:2",
-          "address": "bc1qalh5jmry08m5dj0052dyktnxspepga5ntllxtu",
+          "outpoint": "0e1f8ed11e5babd36c993f062737918da375edfc8f7f120a1da9e7347bd6b509:2",
+          "address": "bc1qlwkj05efksw8m4dtas90tmt765y72ft8zavgvt",
           "sat_range_start": "1773906329071465",
           "sat_range_end": "1773906329777337",
           "sat_count": 705873,
-          "input_offset": "14137170576",
-          "last_moved": "2026-12-05 17:04:48",
-          "first_seen": "2026-12-05 18:35:01"
+          "input_offset": "5928688324",
+          "last_moved": "2026-12-06 13:04:11",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "db72845032007bcb035ce693ac9d5b1ce32b8878ad240cb340a520239bfb5185:0",
@@ -1494,18 +1494,14 @@
           "first_seen": "2026-05-12 15:39:57"
         },
         {
-          "outpoint": "6a79e75716004b6915f04cd6b4b5045609724cf70480f73fd6abcff939450b06:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b:0",
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
           "sat_range_start": "1773906266688267",
           "sat_range_end": "1773906267076059",
           "sat_count": 387793,
-          "input_offset": "96003931963",
-          "last_moved": "2021-04-25 16:07:13",
-          "first_seen": "2026-05-09 17:08:15",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "3496003931963",
+          "last_moved": "2026-12-06 14:32:42",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "7b7456795b19e11736620427a14d66f486404aecaa3e9ee61d162fc719c9f0a5:0",
@@ -1638,18 +1634,14 @@
           "first_seen": "2026-09-25 18:35:41"
         },
         {
-          "outpoint": "d4a5274b83a82294b2f88c91111acbd2646aefe613eca780e821dbdfcfb913d3:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b:0",
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
           "sat_range_start": "1773906074280618",
           "sat_range_end": "1773906074636120",
           "sat_count": 355503,
-          "input_offset": "46434621645",
-          "last_moved": "2021-05-12 19:07:39",
-          "first_seen": "2026-05-13 18:53:23",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "646434621645",
+          "last_moved": "2026-12-06 14:32:42",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "bf6e829692e4bd99d55a5d45a8dc5ba8846222500a8a97b5eaa81ac36f3a6387:20",
@@ -1912,18 +1904,14 @@
           "first_seen": "2026-05-09 18:04:30"
         },
         {
-          "outpoint": "f32a4f0d2a2877b34e75c013444a93906ad3b6d7423caa45b09a0a81f476c438:1",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "a6f8475266f798d0ed7bcf8d8c2045c2a9e53c47c35ac03a188a05f0cc8bb70c:0",
+          "address": "bc1qhauqjz4wae4tr4f52pjze5fwsfvq44lm4ajr8y",
           "sat_range_start": "1773906224951504",
           "sat_range_end": "1773906225225378",
           "sat_count": 273875,
-          "input_offset": "133133463477",
-          "last_moved": "2021-04-25 15:37:13",
-          "first_seen": "2026-05-14 18:25:49",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "3533133463477",
+          "last_moved": "2026-12-06 14:28:57",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "ddedce11ea8f04e330ad2cec6aac12df69e31244c72fb03c035b056c4e6afe86:0",
@@ -2150,18 +2138,14 @@
           }
         },
         {
-          "outpoint": "d94f79483b2ed1dd286a4afa41325e7fd76106ef64bfaf408ac7cb66c88fe977:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906138102246",
           "sat_range_end": "1773906138299353",
           "sat_count": 197108,
-          "input_offset": "87451829832",
-          "last_moved": "2021-02-12 01:24:03",
-          "first_seen": "2026-05-12 04:31:40",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "3487451829832",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "e24b8eff2c3a15c4823c3709300e97b7a24310c4b453216165c1273ca1168561:3",
@@ -2882,18 +2866,14 @@
           "first_seen": "2026-05-11 18:06:03"
         },
         {
-          "outpoint": "fd8e79e82ddf36a9d01bdff0644c9084fe2590a551a7b780664b1a165b387cfb:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "8de34e2737484f51ea4fbf1ecb6fd32b9688d06adb3c998e106f2c4583cbb664:0",
+          "address": "bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh",
           "sat_range_start": "1773906252667062",
           "sat_range_end": "1773906252793561",
           "sat_count": 126500,
-          "input_offset": "95636535676",
-          "last_moved": "2021-02-12 01:24:03",
-          "first_seen": "2026-05-09 17:32:03",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "1295636535676",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "dd30815cf4903a77cecc008326f0885aaa80c7a81d84056b797f992428cf8980:1",
@@ -2936,18 +2916,14 @@
           "first_seen": "2026-05-13 09:27:03"
         },
         {
-          "outpoint": "d4a5274b83a82294b2f88c91111acbd2646aefe613eca780e821dbdfcfb913d3:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b:0",
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
           "sat_range_start": "1773906073821628",
           "sat_range_end": "1773906073943316",
           "sat_count": 121689,
-          "input_offset": "46434499956",
-          "last_moved": "2021-05-12 19:07:39",
-          "first_seen": "2026-05-13 18:53:19",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "646434499956",
+          "last_moved": "2026-12-06 14:32:42",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "7910fdb3063ddd617eee659bfba1852f2e68be80e4e772590be3bcfe2ac944a4:1",
@@ -3150,18 +3126,14 @@
           "first_seen": "2026-05-11 18:15:12"
         },
         {
-          "outpoint": "228393b3fd9fee3a02534b7bb3172b6f0da66d0ac4d4e36e0b8900039441e3d6:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906036802405",
           "sat_range_end": "1773906036908261",
           "sat_count": 105857,
-          "input_offset": "169653680407",
-          "last_moved": "2021-01-14 06:03:29",
-          "first_seen": "2026-05-11 18:55:34",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "2769653680407",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "66130821b7d7ad085e8999f3d5ae4d1463b22d0afb789f2b4fdafc14836f9ed5:0",
@@ -3284,18 +3256,14 @@
           "first_seen": "2026-09-24 11:37:29"
         },
         {
-          "outpoint": "3fd7fa59fd6e662a1beff03aa5152ac8fb7e9e953d8217b06e2738ee453513f9:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "8de34e2737484f51ea4fbf1ecb6fd32b9688d06adb3c998e106f2c4583cbb664:0",
+          "address": "bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh",
           "sat_range_start": "1773906253652442",
           "sat_range_end": "1773906253750124",
           "sat_count": 97683,
-          "input_offset": "48946664901",
-          "last_moved": "2021-03-05 12:50:42",
-          "first_seen": "2026-05-09 16:38:01",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "3848946664901",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "0f15d623cfac7e025c7d3d9e411d17faf8ec5668071e57be911beaf5655cd3d0:1",
@@ -3458,18 +3426,14 @@
           "first_seen": "2026-09-01 11:08:10"
         },
         {
-          "outpoint": "d94f79483b2ed1dd286a4afa41325e7fd76106ef64bfaf408ac7cb66c88fe977:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906255102929",
           "sat_range_end": "1773906255191983",
           "sat_count": 89055,
-          "input_offset": "83472133510",
-          "last_moved": "2021-02-12 01:24:03",
-          "first_seen": "2026-05-09 16:25:22",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "3483472133510",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "908dc0b21734a4dacfe77f6001289ad270632ee7ca8c945533eddd84a01b1c2a:1",
@@ -4754,18 +4718,14 @@
           "first_seen": "2026-05-13 00:09:25"
         },
         {
-          "outpoint": "0c65ce43345cc03117245c313c8e93312637cb72ea0048ebe1977a6fede18c43:1",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906126912521",
           "sat_range_end": "1773906126949041",
           "sat_count": 36521,
-          "input_offset": "29508627326",
-          "last_moved": "2021-02-12 01:24:03",
-          "first_seen": "2026-05-12 05:26:18",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "229508627326",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "3e3a7ffe2348c4b08cba3863d9515b364a9114e622b7b727c0e8234a42d90836:1",
@@ -5062,14 +5022,14 @@
           "first_seen": "2026-10-22 22:35:15"
         },
         {
-          "outpoint": "7e1785decb84a8852e1d8a7a011dcafaf1b9e0da2510be89ec42ec2f39925683:1",
-          "address": "34HpHYiyQwg69gFmCq2BGHjF1DZnZnBeBP",
+          "outpoint": "0744b6fd35f09ce9f5c883522de5a531ec35f5d1bcadf64559c5896b19cd8003:0",
+          "address": "bc1qa48crqszqflx93ytzhwwr5lnkkjzaq9qg37mdd",
           "sat_range_start": "1773906185597390",
           "sat_range_end": "1773906185626909",
           "sat_count": 29520,
-          "input_offset": "215890833090",
-          "last_moved": "2021-10-22 20:49:49",
-          "first_seen": "2026-05-12 05:33:43"
+          "input_offset": "3343425369056",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "d0505e19ba9fee59e8c728149b1cf4f796e0bfb4fa80ba3e23d87d674e488605:0",
@@ -5512,18 +5472,14 @@
           "first_seen": "2026-05-11 19:23:56"
         },
         {
-          "outpoint": "3671fd2d2a6e52ce4afb48dab78629f5e449ac084aa19f762799be3188e9f692:1",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b:0",
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
           "sat_range_start": "1773906024010332",
           "sat_range_end": "1773906024028843",
           "sat_count": 18512,
-          "input_offset": "84849797548",
-          "last_moved": "2021-05-04 20:43:20",
-          "first_seen": "2026-05-12 01:49:58",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "5084849797548",
+          "last_moved": "2026-12-06 14:32:42",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "2ef934c8f9aa7e30c15708105c706e0b48c65c60d42383e24569da52a262c488:0",
@@ -5710,18 +5666,14 @@
           "first_seen": "2026-08-02 02:05:11"
         },
         {
-          "outpoint": "8fdce99a7deb3ba0448d2e70e5d996bfddddcbf206a84fa4ef2037e5999a0ed9:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906256221916",
           "sat_range_end": "1773906256237035",
           "sat_count": 15120,
-          "input_offset": "55853428374",
-          "last_moved": "2021-02-12 00:17:13",
-          "first_seen": "2026-05-09 16:31:10",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "2455853428374",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "6c8399f8c06629221b719ffdeb68b1fcf27a9afbc5214b9789534940d5c03030:1",
@@ -5932,18 +5884,14 @@
           "first_seen": "2026-05-13 11:55:42"
         },
         {
-          "outpoint": "8fdce99a7deb3ba0448d2e70e5d996bfddddcbf206a84fa4ef2037e5999a0ed9:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906254449224",
           "sat_range_end": "1773906254461066",
           "sat_count": 11843,
-          "input_offset": "55840694154",
-          "last_moved": "2021-02-12 00:17:13",
-          "first_seen": "2026-05-09 16:31:01",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "2455840694154",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "2c325f4098dd9415bf7854a6290c09c6859d47e35d94a817951cc3ab46e780b8:0",
@@ -6442,18 +6390,14 @@
           "first_seen": "2026-08-26 02:44:02"
         },
         {
-          "outpoint": "8fdce99a7deb3ba0448d2e70e5d996bfddddcbf206a84fa4ef2037e5999a0ed9:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906252793562",
           "sat_range_end": "1773906252800136",
           "sat_count": 6575,
-          "input_offset": "55865060388",
-          "last_moved": "2021-02-12 00:17:13",
-          "first_seen": "2026-05-09 16:30:50",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "2455865060388",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "4fb40b389844919ca047f700b3f7c81608518e6e09ad42caea6580d136d1af74:0",
@@ -6466,18 +6410,14 @@
           "first_seen": "2026-05-12 16:47:12"
         },
         {
-          "outpoint": "8fdce99a7deb3ba0448d2e70e5d996bfddddcbf206a84fa4ef2037e5999a0ed9:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906252660816",
           "sat_range_end": "1773906252667061",
           "sat_count": 6246,
-          "input_offset": "55865073209",
-          "last_moved": "2021-02-12 00:17:13",
-          "first_seen": "2026-05-09 16:31:50",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "2455865073209",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:01"
         },
         {
           "outpoint": "96e4212ef6c4f47f002f6c7cd2db3c8d438a93ca790e4bf80ae188213ad8932d:1",
@@ -7482,18 +7422,14 @@
           "first_seen": "2026-05-14 18:27:01"
         },
         {
-          "outpoint": "434f08591498b2870087be939b20f2fbebecd80d04066623f9aadcfd98e28bad:1",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b:0",
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
           "sat_range_start": "1773906219853283",
           "sat_range_end": "1773906219855368",
           "sat_count": 2086,
-          "input_offset": "133776506677",
-          "last_moved": "2021-05-12 19:10:29",
-          "first_seen": "2026-05-11 02:57:04",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "5933776506677",
+          "last_moved": "2026-12-06 14:32:42",
+          "first_seen": "2026-12-06 14:35:02"
         },
         {
           "outpoint": "c4e79d964ee055297bb718a7315ecc5da6a0f45f35dd10983b99ec342d4c5e41:78",
@@ -7636,18 +7572,14 @@
           "first_seen": "2026-08-26 10:35:14"
         },
         {
-          "outpoint": "43704cd1a4373855d4eacfd0d2cbdf0ee6e3141f342436f572d3628af451d974:0",
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "outpoint": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2:0",
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
           "sat_range_start": "1773906055199069",
           "sat_range_end": "1773906055200728",
           "sat_count": 1660,
-          "input_offset": "76531860990",
-          "last_moved": "2021-02-12 01:24:03",
-          "first_seen": "2026-05-12 18:15:55",
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
+          "input_offset": "876531860990",
+          "last_moved": "2026-12-06 14:19:32",
+          "first_seen": "2026-12-06 14:35:02"
         },
         {
           "outpoint": "ad138f2a9061e77dddf7926cf586837c12cfcf682acdf26fd07da5c4f0d0a1ce:7",
@@ -8936,17 +8868,6 @@
           "btc_balance_sats": 200000149786
         },
         {
-          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
-          "range_count": 19,
-          "outpoint_count": 14,
-          "bhang_sats": 2005842,
-          "btc_balance_sats": 24859759320425,
-          "wallet_label": {
-            "label": "Binance Cold Wallet",
-            "kind": "exchange"
-          }
-        },
-        {
           "address": "17gwo8AveuUKKeoM8RXnjnvb2VGVrd1QQg",
           "range_count": 2,
           "outpoint_count": 1,
@@ -9010,6 +8931,13 @@
           "btc_balance_sats": 1560181848422
         },
         {
+          "address": "bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc",
+          "range_count": 5,
+          "outpoint_count": 1,
+          "bhang_sats": 885583,
+          "btc_balance_sats": 6599999998482
+        },
+        {
           "address": "bc1qj589mwxxqppxr73q4ueyzx8pdnc3fc2fk25xzangp3ku3pt68mls78rc0m",
           "range_count": 2,
           "outpoint_count": 1,
@@ -9038,6 +8966,13 @@
           "btc_balance_sats": 474261302843
         },
         {
+          "address": "bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5",
+          "range_count": 9,
+          "outpoint_count": 1,
+          "bhang_sats": 469985,
+          "btc_balance_sats": 3799999997650
+        },
+        {
           "address": "1DnhBCSAGMzSLEDfExBpoN64C3MVH4uYtc",
           "range_count": 3,
           "outpoint_count": 1,
@@ -9056,7 +8991,7 @@
           "range_count": 3,
           "outpoint_count": 2,
           "bhang_sats": 371736,
-          "btc_balance_sats": 1326912582341
+          "btc_balance_sats": 1327152002395
         },
         {
           "address": "bc1q0ymzksy046tv4z88ts5nmu7s574umnwmdev3rt",
@@ -9105,7 +9040,7 @@
           "range_count": 6,
           "outpoint_count": 5,
           "bhang_sats": 281810,
-          "btc_balance_sats": 8692214742130
+          "btc_balance_sats": 8694247065714
         },
         {
           "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
@@ -9119,7 +9054,7 @@
           "range_count": 5,
           "outpoint_count": 4,
           "bhang_sats": 276120,
-          "btc_balance_sats": 4150174640556
+          "btc_balance_sats": 4150990228873
         },
         {
           "address": "bc1q0u35spz0y30hnyg676zjcg5v4g6xs65lpcu9af",
@@ -9148,6 +9083,13 @@
           "outpoint_count": 1,
           "bhang_sats": 236621,
           "btc_balance_sats": 141498374
+        },
+        {
+          "address": "bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh",
+          "range_count": 2,
+          "outpoint_count": 1,
+          "bhang_sats": 224183,
+          "btc_balance_sats": 4399999997015
         },
         {
           "address": "bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfc27a4",
@@ -9183,6 +9125,17 @@
           "outpoint_count": 1,
           "bhang_sats": 156722,
           "btc_balance_sats": 9185011574413
+        },
+        {
+          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "range_count": 2,
+          "outpoint_count": 2,
+          "bhang_sats": 152216,
+          "btc_balance_sats": 1659759320425,
+          "wallet_label": {
+            "label": "Binance Cold Wallet",
+            "kind": "exchange"
+          }
         },
         {
           "address": "bc1qtf50my2qjmpcrxd6lj8gmx35eeevu4mfrjzmeh",
@@ -9424,7 +9377,7 @@
           "range_count": 2,
           "outpoint_count": 1,
           "bhang_sats": 2210,
-          "btc_balance_sats": 2476776214418
+          "btc_balance_sats": 2469690533676
         },
         {
           "address": "34pVmupJpoFmML5L97iQqRQ8aBBgrPfY9Y",
