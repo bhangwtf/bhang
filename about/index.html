@@ -40,6 +40,12 @@
   }
   .about-tab.active { color: var(--gold); }
   .about-tab:not(.active):hover { color: var(--text-strong); }
+  .about-tab-soon {
+    color: var(--muted);
+    cursor: default;
+    user-select: none;
+    opacity: 0.72;
+  }
   .about-tab-dot {
     font-size: 28px;
     font-weight: 700;
@@ -139,6 +145,7 @@
       <a href="/about" class="about-tab active" aria-current="page">BHANG</a>
       <span class="about-tab-dot" aria-hidden="true">·</span>
       <a href="/about/vision" class="about-tab">VISION</a>
+      <span class="about-tab-dot" aria-hidden="true">·</span>
     </nav>
     <p class="about-muted" style="font-size:14px;margin-bottom:32px;">A 100 Year Generative Art on Bitcoin</p>
 

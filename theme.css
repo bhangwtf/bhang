@@ -141,6 +141,13 @@ td .chain-link {
   display: inline;
 }
 
+#about-page .about-tab-soon {
+  color: var(--muted);
+  cursor: default;
+  user-select: none;
+  opacity: 0.72;
+}
+
 @media (max-width: 600px) {
   #footer .footer-theme {
     padding: 0 10px;

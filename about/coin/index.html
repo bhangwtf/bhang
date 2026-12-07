@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<script>(function(){try{var t=localStorage.getItem("bhang-theme");document.documentElement.setAttribute("data-theme",(t==="light"||t==="dark")?t:"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+<link rel="stylesheet" href="/theme.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Permissions-Policy" content="autoplay=(self 'https://ordinals.com'), fullscreen=(self 'https://ordinals.com'), camera=(self 'https://ordinals.com'), gyroscope=(self 'https://ordinals.com'), accelerometer=(self 'https://ordinals.com'), xr-spatial-tracking=(self 'https://ordinals.com' 'https://bhang.wtf')">
+<title>BHANG COIN</title>
+<link rel="canonical" href="/about/coin">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+  body { overflow-y: auto; padding-bottom: 56px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  #about-page { min-height: calc(100vh - 56px); color: var(--text-strong); background: var(--bg); }
+  .about-inner { color: var(--text); }
+  .about-title { color: var(--gold); }
+  .about-muted { color: var(--muted); }
+  .about-dim { color: var(--muted-strong); }
+  .about-strong { color: var(--text-strong); }
+  .about-gold { color: var(--gold); }
+  .about-card { border: 1px solid var(--line); border-radius: 8px; background: var(--bg-soft); }
+  .about-link { color: var(--gold); text-decoration: none; }
+
+  .about-tabs {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+  .about-tab {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+    text-decoration: none;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  .about-tab.active { color: var(--gold); }
+  .about-tab:not(.active):hover { color: var(--text-strong); }
+  .about-tab-dot {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--muted);
+    user-select: none;
+  }
+
+  .about-art-wrap {
+    position: relative;
+    margin-bottom: 32px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #000;
+  }
+  .about-art-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: #000;
+  }
+  .about-art-stage iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #000;
+  }
+  .coin-hero-wrap {
+    max-width: min(100%, 420px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .coin-hero-wrap .about-art-stage {
+    aspect-ratio: 1 / 1;
+  }
+  .sat-render-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    width: 100%;
+  }
+  .sat-render {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #000;
+  }
+  .sat-render-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #000;
+  }
+  .sat-render-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #000;
+  }
+  .sat-render-label {
+    display: block;
+    padding: 6px 8px;
+    font-size: 10px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    background: var(--bg-soft);
+    text-decoration: none;
+  }
+  .sat-render-label:hover { color: var(--gold); }
+
+  #footer {
+    position: fixed; bottom: 0; left: 0; width: 100%; height: 56px;
+    background: var(--footer-bg); border-top: 1px solid var(--footer-border);
+    display: flex; z-index: 1000;
+  }
+  #footer a {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    color: var(--footer-text); font-size: 13px; font-weight: 500;
+    letter-spacing: 1px; text-transform: uppercase; text-decoration: none;
+  }
+  #footer a:hover { color: var(--footer-text-hover); background: var(--footer-hover-bg); }
+  #footer a.active { color: var(--footer-text-hover); border-top: 2px solid var(--gold); }
+  @media (max-width: 600px) {
+    body { padding-bottom: 48px; }
+    #footer { height: 48px; }
+    #footer a { font-size: 11px; letter-spacing: 0.5px; }
+    .detail-grid { grid-template-columns: 100px 1fr !important; gap: 6px 10px !important; font-size: 12px !important; }
+    .about-inner { padding: 8px !important; }
+    .about-title { font-size: 22px !important; }
+    .about-tab,
+    .about-tab-dot { font-size: 22px; }
+    h2.about-title { font-size: 15px !important; }
+    .about-inner p { font-size: 13px !important; line-height: 1.5 !important; }
+    .about-art-stage { aspect-ratio: 1 / 1; min-height: 280px; }
+    .about-art-stage iframe {
+      touch-action: manipulation;
+      pointer-events: auto;
+    }
+    .sat-render-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<div id="about-page">
+<div class="about-inner" style="max-width:720px;margin:0 auto;padding:24px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.7;">
+
+    <nav class="about-tabs" aria-label="About inscriptions"></nav>
+    <p class="about-muted" style="font-size:14px;margin-bottom:32px;">Rune etch <a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link">BHANG ⌘</a> on Block 9 450x · center hop on <a href="/about/vision" class="about-link">BHANG VISION</a></p>
+
+    <div class="about-art-wrap coin-hero-wrap">
+      <div class="about-art-stage">
+        <iframe
+          title="BHANG rune etch (3D preview)"
+          src="https://ordinals.com/content/4200cdee5c4afac6a29fc3367d7cd3a2f53ef6cf7e07f596dee26412b3f70069i0"
+          loading="eager"
+          referrerpolicy="no-referrer-when-downgrade"
+          allow="autoplay; fullscreen; camera; gyroscope; accelerometer; xr-spatial-tracking"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <p class="about-muted" style="text-align:center;margin:12px 0 0;font-size:13px;">Preview only in frame. <a href="https://ordinals.com/content/4200cdee5c4afac6a29fc3367d7cd3a2f53ef6cf7e07f596dee26412b3f70069i0" target="_blank" rel="noopener" class="about-link">Open full page for AR</a></p>
+    </div>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:32px;">What This Is</h2>
+    <p>COIN is the third sat in the Bhang Vision trinity. The host on <a href="/about/vision" class="about-link">BHANG VISION</a> hardcodes sat <a href="https://ordinals.com/sat/45072904146" target="_blank" rel="noopener" class="about-link">45,072,904,146</a>. Latest inscription on that sat wins as the tip.</p>
+    <p>The current tip is a rune etch: <a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link">BHANG ⌘</a>, supply <span class="about-strong">420,000,000,000</span>, inscribed as interactive HTML with AR. Future reinscriptions on this sat can replace the tip without reminting the cube host.</p>
+    <p>The etch includes WebXR AR (place the coin on a surface, rotate and move it). AR runs on the <a href="https://ordinals.com/content/4200cdee5c4afac6a29fc3367d7cd3a2f53ef6cf7e07f596dee26412b3f70069i0" target="_blank" rel="noopener" class="about-link">full etch page on ordinals.com</a> in a top level tab on a phone or tablet with a WebXR capable browser (typically Android Chrome over HTTPS).</p>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:32px;">Parent</h2>
+    <p>Ordinals parent tag points at <a href="/about" class="about-link">BHANG</a> glasses. This coin sat belongs to the <a href="/about/vision" class="about-link">BHANG VISION</a> stack. It is not the art host sat or the engine sat.</p>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:40px;">Rune Etch</h2>
+    <div class="about-card" style="border-radius:8px;padding:20px;margin:16px 0;font-size:13px;font-family:'JetBrains Mono',monospace;">
+      <div class="detail-grid" style="display:grid;grid-template-columns:140px 1fr;gap:8px 16px;">
+        <span class="about-dim">Kind</span>
+        <span class="about-strong">Rune etch</span>
+        <span class="about-dim">Rune ticker</span>
+        <span class="about-strong"><a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link about-gold">BHANG ⌘</a></span>
+        <span class="about-dim">Rune supply</span>
+        <span class="about-strong">420,000,000,000</span>
+        <span class="about-dim">Rune symbol</span>
+        <span class="about-gold">⌘</span>
+        <span class="about-dim">Features</span>
+        <span class="about-strong">AR (camera)</span>
+        <span class="about-dim">Content Type</span>
+        <span class="about-strong">text/html</span>
+        <span class="about-dim">Content Size</span>
+        <span class="about-strong">17.7 KB</span>
+        <span class="about-dim">Block</span>
+        <span class="about-strong">979,146</span>
+        <span class="about-dim">Timestamp</span>
+        <span class="about-strong">7 Dec 2026</span>
+        <span class="about-dim">Charms</span>
+        <span class="about-strong">&#128290; Nineball · &#10084;&#65039;&#8205;&#128293;</span>
+        <span class="about-dim">Parent</span>
+        <a href="/about" class="about-link">BHANG Glasses</a>
+      </div>
+    </div>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:40px;">The Coin Sat</h2>
+    <div class="about-card" style="border-radius:8px;padding:20px;margin:16px 0;font-size:13px;font-family:'JetBrains Mono',monospace;">
+      <div class="detail-grid" style="display:grid;grid-template-columns:140px 1fr;gap:8px 16px;">
+        <span class="about-dim">Number</span>
+        <span class="about-strong"><a href="https://ordinals.com/sat/45072904146" target="_blank" rel="noopener" class="about-link">45,072,904,146</a> <span class="about-dim">(Block 9 450x)</span></span>
+        <span class="about-dim">Name</span>
+        <span class="about-strong">nvsxsmfxltf</span>
+        <span class="about-dim">Role</span>
+        <span class="about-strong">Coin tip sat</span>
+        <span class="about-dim">Charms</span>
+        <span class="about-strong">&#128290; Nineball</span>
+        <span class="about-dim">Latest tip</span>
+        <span class="about-strong"><a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link">BHANG ⌘</a></span>
+      </div>
+      <div class="sat-render-grid" aria-label="Rune etch on the coin sat">
+        <div class="sat-render">
+          <div class="sat-render-frame">
+            <iframe title="BHANG rune etch on coin sat" src="https://ordinals.com/content/4200cdee5c4afac6a29fc3367d7cd3a2f53ef6cf7e07f596dee26412b3f70069i0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="autoplay; camera; gyroscope; xr-spatial-tracking"></iframe>
+          </div>
+          <a class="sat-render-label" href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener">BHANG ⌘</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:40px;">Runes</h2>
+    <p><a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link">BHANG ⌘</a> is etched as a Rune. Fungible supply and transfers live on Bitcoin mainnet, not on another chain or a parallel token ledger patched onto inscriptions.</p>
+    <ul style="margin:16px 0 0;padding-left:1.25em;">
+      <li style="margin-bottom:10px;">Settlement is Bitcoin L1. Balances move when your UTXOs move. No bridge, no wrapped asset, no dependence on another network’s validators.</li>
+      <li style="margin-bottom:10px;">Fees are paid in satoshis. You do not need a separate gas token or smart contract platform account to send or receive.</li>
+      <li style="margin-bottom:10px;">Security is Bitcoin’s. Mining work and full nodes enforce the same consensus that backs BTC, not a smaller staking set on an altchain.</li>
+      <li style="margin-bottom:10px;">The etch fixes name, symbol, and supply in one on-chain definition. Wallets and indexers derive balances from Bitcoin transactions instead of trusting an off-chain API as source of truth.</li>
+      <li style="margin-bottom:10px;">Compared with inscription heavy fungible designs on Bitcoin, Runes encode transfers in compact runestone outputs instead of passing a token inscription through every hop.</li>
+      <li style="margin-bottom:0;">Compared with account model tokens elsewhere, ownership stays UTXO native. What you hold is spendable with the same keys that control your bitcoin.</li>
+    </ul>
+
+    <h2 class="about-title" style="font-size:18px;margin-top:40px;">Updates Without Remint</h2>
+    <p>Reinscribe on this sat to change the tip. Baseline glass on the art host stays frozen. See the full trinity on <a href="/about/vision" class="about-link">BHANG VISION</a>.</p>
+
+    <div class="about-dim" style="margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;text-align:center;">
+      <a href="https://ordinals.com/rune/BHANG" target="_blank" rel="noopener" class="about-link">BHANG ⌘ on ordinals.com</a>
+      <span style="margin:0 12px;">&middot;</span>
+      <a href="https://x.com/bhangbuddy" target="_blank" rel="noopener" class="about-link">@bhangbuddy</a>
+    </div>
+
+  </div>
+</div>
+<nav id="footer">
+  <div class="footer-nav">
+    <a href="/">Home</a>
+    <a class="active" href="/about">About</a>
+    <a href="/tracker-v2">Tracker</a>
+    <a href="/treasury">Treasury</a>
+  </div>
+</nav>
+<script src="/theme.js"></script>
+<script>
+  if (window.BhangTheme) {
+    BhangTheme.mountThemeToggle(document.getElementById('footer'));
+  }
+</script>
+</body>
+</html>

@@ -70,6 +70,55 @@
     return btn;
   }
 
+  function aboutTabActiveFromPath() {
+    var p = (location.pathname || "").replace(/\/index\.html$/i, "");
+    if (p.length > 1 && p.endsWith("/")) p = p.slice(0, -1);
+    if (p === "/about/vision") return "vision";
+    if (p === "/about/coin") return "coin";
+    if (p === "/about") return "bhang";
+    return null;
+  }
+
+  function mountAboutInscriptionTabs() {
+    var nav = document.querySelector(
+      "#about-page nav.about-tabs[aria-label='About inscriptions']",
+    );
+    if (!nav) return;
+
+    var active = aboutTabActiveFromPath();
+    if (!active) return;
+
+    function tab(label, href, isActive) {
+      if (isActive) {
+        return (
+          '<a href="' +
+          href +
+          '" class="about-tab active" aria-current="page">' +
+          label +
+          "</a>"
+        );
+      }
+      return '<a href="' + href + '" class="about-tab">' + label + "</a>";
+    }
+
+    nav.innerHTML =
+      tab("BHANG", "/about", active === "bhang") +
+      '<span class="about-tab-dot" aria-hidden="true">·</span>' +
+      tab("VISION", "/about/vision", active === "vision") +
+      '<span class="about-tab-dot" aria-hidden="true">·</span>' +
+      tab("COIN", "/about/coin", active === "coin");
+  }
+
+  function initAboutInscriptionTabs() {
+    mountAboutInscriptionTabs();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initAboutInscriptionTabs);
+  } else {
+    initAboutInscriptionTabs();
+  }
+
   // Apply early when this file loads (head script already set attribute).
   applyTheme(readStoredTheme());
 
@@ -79,5 +128,6 @@
     applyTheme: applyTheme,
     toggleTheme: toggleTheme,
     mountThemeToggle: mountThemeToggle,
+    mountAboutInscriptionTabs: mountAboutInscriptionTabs,
   };
 })(window);
